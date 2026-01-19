@@ -1,0 +1,7 @@
+{
+  "name": "BRAGA - Delivery Premium",
+  "description": "Uma plataforma de delivery moderna e sofisticada focada na experiência do usuário, com cores vibrantes e interface intuitiva.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
